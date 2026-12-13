@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kkaaas.github.io/free-online-tools/sitemap.xml

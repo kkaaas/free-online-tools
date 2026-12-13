@@ -1,0 +1,40 @@
+# 免费在线计算器与高效实用软件教程库
+
+> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。
+
+- [Portal Home](https://kkaaas.github.io/free-online-tools/)
+- [Latest Discovery Feed](https://kkaaas.github.io/free-online-tools/latest.html)
+- [XML Sitemap](https://kkaaas.github.io/free-online-tools/sitemap.xml)
+- [RSS Feed](https://kkaaas.github.io/free-online-tools/rss.xml)
+
+## Featured Pages
+- [Unix时间戳在线转换器（秒/毫秒互转北京时间）](https://kkaaas.github.io/free-online-tools/tool-shijianchuo-zhuanhuan.html): 支持10位秒级与13位毫秒级Unix时间戳与北京时间（UTC+8）一键双向互转，附当前实时时间戳。
+- [JSON在线格式化、压缩与语法校验工具](https://kkaaas.github.io/free-online-tools/tool-json-geshihua.html): 一键美化缩进JSON代码、压缩去空格并精准提示语法错误位置，全程浏览器本地运行不上传数据。
+- [高强度随机密码在线生成器（本地生成不上传）](https://kkaaas.github.io/free-online-tools/tool-qiangmima-shengcheng.html): 纯浏览器本地加密随机算法生成8-32位高强度密码，可自由勾选大小写字母、数字与特殊符号。
+- [在线字数统计器（中文/英文/标点/去重行）](https://kkaaas.github.io/free-online-tools/tool-zishu-tongji.html): 粘贴文章实时统计中文字数、英文词数、总字符数、段落行数，并支持一键去除空行与重复行。
+- [差旅报销单金额大写自动生成工具](https://kkaaas.github.io/free-online-tools/tool-baoxiao-daxie.html): 报销单填表神器：自动处理元、角、分与连续零位规则，零错误率直接抄写或复制。
+- [财务大写金额校验与一键复制工具](https://kkaaas.github.io/free-online-tools/tool-shuzi-daxie-fuzhi.html): 支持最大千亿级人民币金额实时转换中文繁体大写，手机与电脑打开即用免安装。
+- [发票与合同金额数字转中文大写工具](https://kkaaas.github.io/free-online-tools/tool-fapiao-jine-daxie.html): 杜绝合同签单与发票报销写错零/整字，严格遵循财务会计规范自动校验小数点后两位。
+- [人民币金额大写在线转换器（财务报销专用）](https://kkaaas.github.io/free-online-tools/tool-renminbi-daxie.html): 输入阿拉伯数字金额一键生成规范银行支票/发票报销中文大写（壹贰叁肆伍陆柒捌玖拾佰仟万亿圆整），支持一键复制。
+- [科学减脂每日碳水蛋白质热量分配器](https://kkaaas.github.io/free-online-tools/tool-jianzhi-reliang.html): 基于TDEE总消耗自动生成温和减脂日热量目标，避免过度节食导致代谢下降。
+- [男女身高标准体重对照自测工具](https://kkaaas.github.io/free-online-tools/tool-biaozhun-tizhong.html): 结合身高与体重一键判断体型区间并给出健康体重上下限与日常饮水/热量建议。
+- [基础代谢BMR与每日减脂热量TDEE计算器](https://kkaaas.github.io/free-online-tools/tool-jichudaixie-bmr.html): 输入身高、体重、年龄与性别，按Mifflin-St Jeor公式精准计算基础代谢与科学减脂热量缺口。
+- [中国标准BMI体质指数与标准体重计算器](https://kkaaas.github.io/free-online-tools/tool-bmi-jisuanqi.html): 按中国成人BMI标准（18.5-23.9）实时计算BMI数值、理想体重范围与基础代谢热量。
+- [面积单位换算器（平方米/亩/公顷/平方尺）](https://kkaaas.github.io/free-online-tools/tool-mianji-mu-pingfang.html): 购房与农地面积换算必备：1亩=666.67平方米，一键互转平方米、公顷、亩与平方英尺。
+- [重量单位在线换算器（克/斤/公斤/磅/盎司）](https://kkaaas.github.io/free-online-tools/tool-zhongliang-huansuan.html): 烘焙配方、海淘包裹与日常买菜必备：克、两、斤、千克、磅、盎司实时精准互转。
+- [存储容量换算器（B/KB/MB/GB/TB互转）](https://kkaaas.github.io/free-online-tools/tool-cunchu-gb-mb.html): 按1024二进制与1000厂商标准快速换算KB、MB、GB、TB，看清硬盘标称与实际容量差异。
+- [全能单位换算器（长度/重量/面积/存储）](https://kkaaas.github.io/free-online-tools/tool-danwei-huansuan.html): 一站支持厘米英寸、斤公斤磅、平方米亩、MB与GB存储容量等多维度高精度实时换算。
+- [工作日与自然日跨度在线速算工具](https://kkaaas.github.io/free-online-tools/tool-gongzuori-tianshu.html): 快速统计起止日期间的总自然日、完整周数与周末天数，排期与考勤核对专用。
+- [重要节日/考试/项目倒计时天数计算器](https://kkaaas.github.io/free-online-tools/tool-daojishi-tianshu.html): 实时计算今天距离高考、考研、春节或项目上线日还剩多少自然日与工作日参考。
+- [日期加减天数推算器（100天后是几号）](https://kkaaas.github.io/free-online-tools/tool-riqi-tuisuan.html): 输入基准日期与加减天数，一键推算合同到期日、保质期截止日与纪念日对应星期。
+- [两个日期相隔天数在线计算器](https://kkaaas.github.io/free-online-tools/tool-riqi-tianshu.html): 精确计算任意两个公历日期之间相差的天数、周数与大约月数，支持闰年自动识别。
+- [长期养老储蓄复利目标测算器](https://kkaaas.github.io/free-online-tools/tool-yanglaojin-chuxu.html): 输入初始储蓄本金、预期稳健年化收益与持有年限，快速估算退休时累计本息规模。
+- [理财年化收益率与到期收益换算器](https://kkaaas.github.io/free-online-tools/tool-nianhua-shouyi.html): 快速换算不同年化利率下1年、3年、5年真实到期利息收入，告别理财收益模糊宣传。
+- [复利终值与定投收益增长计算器](https://kkaaas.github.io/free-online-tools/tool-fuli-jisuanqi.html): 直观演示本金在复利滚存下的10年/20年本息增长曲线与累计净收益。
+- [银行定期存款利息在线计算器](https://kkaaas.github.io/free-online-tools/tool-cunkuan-lixi.html): 输入本金、年利率与存期，自动计算单利与复利到期本息总额，适合大额存单与定期存款比价。
+- [2027个人所得税汇算清缴退税预估工具](https://kkaaas.github.io/free-online-tools/tool-geshui-tuishui.html): 对照专项附加扣除额度快速预估年度应缴个税，辅助核对个税APP汇算退税明细。
+- [税前转税后实发工资在线速算](https://kkaaas.github.io/free-online-tools/tool-shuihou-gongzi.html): 跳槽谈薪必备：输入税前月薪、社保基数与租房/子女教育扣除项，1秒看清实发到手金额。
+- [年终奖个人所得税速算器（到手估算）](https://kkaaas.github.io/free-online-tools/tool-nianzhongjiang-geshui.html): 一键测算工资与专项附加扣除后的年度应纳税额与实际到手收入，支持自定义社保公积金比例。
+- [2027个人所得税与税后工资计算器](https://kkaaas.github.io/free-online-tools/tool-geshui-jisuanqi.html): 输入月薪、五险一金与专项附加扣除，精准按2027综合所得超额累进税率计算每月个税与到手工资。
+- [车贷月供与真实利息在线计算器](https://kkaaas.github.io/free-online-tools/tool-chedai-yuegong.html): 快速计算3年/5年汽车分期贷款每月还款额与总利息，避开购车金融手续费陷阱。
+- [房贷提前还款省息对比速算器](https://kkaaas.github.io/free-online-tools/tool-tiqian-huankuan.html): 对比缩短年限与减少月供的总利息支出差异，秒算商业贷款与公积金贷款真实利息成本。
