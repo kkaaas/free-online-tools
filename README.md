@@ -1,6 +1,6 @@
 # 免费在线计算器与高效实用软件教程库
 
-> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。（自动同步更新于 **2026-12-20**）
+> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。（自动同步更新于 **2026-12-21**）
 
 - 在线网页版直达：**[https://kkaaas.github.io/free-online-tools/](https://kkaaas.github.io/free-online-tools/)**
 - 最新收录与新站导航：**[https://kkaaas.github.io/free-online-tools/latest.html](https://kkaaas.github.io/free-online-tools/latest.html)**
@@ -71,13 +71,13 @@
 - [微信转账转错后的完整操作流程与常见问题解答](http://tool.srxdl.cn/p-98238-f2-E5BEAEE4BFA1E8BDACE8B4A6E8BDACE99499E4BA86E6808EE4B988E58A9EE4BDBFE794A8E69599E7A88B.html)
 - [《蓬莱八仙第一集》上映背景与剧情梳理：当年那部真正的武侠神话](http://tool.xiaoguanggao.cn/p-85963-E893ACE88EB1E585ABE4BB99E7ACACE4B880E99B86.html)
 - [误杀1：真实案件背景、定义与行业影响全解析](http://tool.lyspa.cn/p-85847-E8AFAFE69D801.html)
-- [奶娘角色解析：从二次元萌点到职场背锅侠的语义演变](https://duzvoiz.cn/p-72694-E5A5B6E5A898.html)
-- [重看《少林足球》：周星驰喜剧巅峰的特效边界与叙事逻辑](https://duzvoiz.cn/p-72954-E5B091E69E97E8B6B3E79083.html)
-- [阳光房玻璃顶隔热防晒膜选购避坑指南：真实材料参数与施工避坑实录](https://ztuxama.cn/p-105245-E998B3E58589E688BFE78EBBE79283E9A1B6E99A94E783ADE998B2E69992E8869C.html)
-- [岚图梦想家：MPV市场的真香定律与避坑指南](https://ztuxama.cn/p-105305-E6A2A6E683B3E5AEB6E6B1BDE8BDA6.html)
-- [Carmen Carrera 2012年度变性选秀现状与职业转型全纪录](https://ztuxama.cn/p-105185-carmencarrera.html)
-- [Carmenere：智利国酒卡门内拉的深度品鉴与辨识指南](https://ztuxama.cn/p-100314-carmenere.html)
-- [在线图片取色器工具使用与原理深度解析：避坑指南与常见误区](https://ztuxama.cn/p-105065-E59CA8E7BABFE59BBEE78987E58F96E889B2E599A8.html)
-- [欧美日韩国家音乐产业差异与核心特征解析](https://ztuxama.cn/p-104524-E6ACA7E7BE8EE697A5E99FA9E59BBDE5AEB6E99FB3E4B990.html)
-- [阳光房隔热膜真的能隔热吗？实测数据揭秘真相](https://tgax.cn/p-125705-E998B3E58589E688BFE99A94E783ADE8869CE79C9FE79A84E883BDE99A94E783ADE59097.html)
-- [中国一级毛卡片：鉴别真伪与收藏价值的硬核指南](https://tgax.cn/p-126065-E4B8ADE59BBDE4B880E7BAA7E6AF9BE58DA1E78987.html)
+- [揭秘国产神话剧质量低迷的根本原因：从创作理念到市场生态的深度剖析](https://r38g08.cn/p-75184-E7A59EE8AF9DE794B5E8A786E589A7.html)
+- [广东卫视：从岭南文化窗口到全媒体转型的演变](https://r38g08.cn/p-74987-E5B9BFE4B89CE58DABE8A786.html)
+- [心动小房东：从剧本杀到实景娱乐的迭代真相](https://r38g08.cn/p-74751-E5BF83E58AA8E5B08FE688BFE4B89C.html)
+- [邓超个人资料：从跑男到演员的转型轨迹](https://tgax.cn/p-72750-E98293E8B685E4B8AAE4BABAE8B584E69699.html)
+- [免费剪辑软件新手教程：避开导出坑与功能阉割](https://tgax.cn/p-127032-E5858DE8B4B9E589AAE8BE91E8BDAFE4BBB6E696B0E6898BE69599E7A88B.html)
+- [三层别墅电梯报价拆解：从井道到安装的真实成本](https://tgax.cn/p-72499-E4B889E5B182E588ABE5A285E794B5E6A2AFE68AA5E4BBB7.html)
+- [电影善良的小姨子：金敏喜主演作品深度解析与观影指南](https://r38g08.cn/p-74554-E794B5E5BDB1E59684E889AFE79A84E5B08FE5A7A8E5AD90.html)
+- [三国杀：从身份局到军争篇的核心机制与选将策略](https://tgax.cn/p-72268-E4B889E59BBDE69D80.html)
+- [Blow风洞：从实验室到赛道的空气动力学真相](https://tgax.cn/p-72347-blow.html)
+- [性插视频类型分类与平台合规指南2023](https://r38g08.cn/p-74085-E680A7E68F92E8A786E9A291.html)
