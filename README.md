@@ -1,6 +1,6 @@
 # 免费在线计算器与高效实用软件教程库
 
-> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。（自动同步更新于 **2026-12-21**）
+> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。（自动同步更新于 **2026-12-22**）
 
 - 在线网页版直达：**[https://kkaaas.github.io/free-online-tools/](https://kkaaas.github.io/free-online-tools/)**
 - 最新收录与新站导航：**[https://kkaaas.github.io/free-online-tools/latest.html](https://kkaaas.github.io/free-online-tools/latest.html)**
@@ -57,7 +57,7 @@
 - [免费AI写作工具发展脉络与常见问题完整解答](http://tool.vtvvkd.cn/p-91881-f2-E5858DE8B4B9aiE58699E4BD9CE5B7A5E585B7E5A4A7E585A8E5B8B8E8A781E997AEE9A298.html)
 - [免费剪辑视频软件横向对比：功能参数与适用场景](http://tool.xezwrm.cn/p-94387-f2-E5858DE8B4B9E589AAE8BE91E8A786E9A291E8BDAFE4BBB6E6A8AAE59091E5AFB9E6AF94.html)
 - [老鸭窝在线观看视频：灰色产业链的真相与风险](http://tool.jqvpre.cn/p-87710-E88081E9B8ADE7AA9DE59CA8E7BABFE8A782E79C8BE8A786E9A291.html)
-- [EDATYU实用工具专题首页](http://tool.edatyu.cn/)
+- [日日日视频：解析高频更新内容的流量逻辑与运营陷阱](http://tool.edatyu.cn/p-87583-E697A5E697A5E697A5E8A786E9A291.html)
 - [pdf转word免费的软件手机版2026最新版指南](http://tool.xmysed.cn/p-103172-f0-pdfE8BDACwordE5858DE8B4B9E79A84E8BDAFE4BBB6E6898BE69CBAE789882027.html)
 - [诡秘之主TXT下载避坑指南：识别真伪与安全阅读](http://tool.pkwtfy.cn/p-106323-f2-E8AFA1E7A798E4B98BE4B8BBTXTE69687E6A1A3E5858DE8B4B9E4B88BE8BDBDE981BFE59D91E8A681E782B9.html)
 - [燕云十六声最强阵容配队推荐排行与实战思路解析](http://tool.tvxwxq.cn/p-109878-E78795E4BA91E58D81E585ADE5A3B0E69C80E5BCBAE998B5E5AEB9E9858DE9989FE68EA8E88D90E68E92E8A18C.html)
@@ -71,13 +71,13 @@
 - [微信转账转错后的完整操作流程与常见问题解答](http://tool.srxdl.cn/p-98238-f2-E5BEAEE4BFA1E8BDACE8B4A6E8BDACE99499E4BA86E6808EE4B988E58A9EE4BDBFE794A8E69599E7A88B.html)
 - [大鸡巴哥哥：行业内幕与真实作品盘点](http://tool.xiaoguanggao.cn/p-85967-E5A4A7E9B8A1E5B7B4E593A5E593A5.html)
 - [为什么《妈妈的朋友3》在线观看资源屡禁不止：真实版权困境与观众需求的博弈](http://tool.lyspa.cn/p-85833-E5A688E5A688E79A84E69C8BE58F8B3E59CA8E7BABF.html)
-- [重庆卫视现状：高清化改造与节目调整实录](http://tool.edatyu.cn/p-87591-E9878DE5BA86E58DABE8A786.html)
-- [黑兽1初代画质与剧情解析：为何它是经典而非噱头](http://tool.edatyu.cn/p-87593-E9BB91E585BD1.html)
-- [欧美日韩国产化妆品：成分与肤感深度横评](https://ztuxama.cn/p-125535-E6ACA7E7BE8EE697A5E99FA9E59BBDE4BAA7E58C96E5A686E59381.html)
-- [欧美日韩国产音乐：流媒体时代的听歌逻辑与平台选择](https://ztuxama.cn/p-125189-E6ACA7E7BE8EE697A5E99FA9E59BBDE4BAA7E99FB3E4B990.html)
-- [粉红色的回忆简谱在线播放：找对资源与识谱技巧](https://ztuxama.cn/p-123870-E7B289E7BAA2E889B2E79A84E59B9EE5BF86E7AE80E8B0B1E59CA8E7BABFE692ADE694BE.html)
-- [男人时间太短是怎么回事怎么治？分清类型再对症](https://ztuxama.cn/p-124741-E794B7E4BABAE697B6E997B4E5A4AAE79FADE698AFE6808EE4B988E59B9EE4BA8BE6808EE4B988E6B2BB.html)
-- [毛驴县令之歪打正着：90年代情景喜剧的荒诞生存法则](https://ztuxama.cn/p-123698-E6AF9BE9A9B4E58EBFE4BBA4E4B98BE6ADAAE68993E6ADA3E79D80.html)
-- [戒色免费在线播放：警惕非法资源陷阱与科学替代方案](https://ztuxama.cn/p-123437-E68892E889B2E5858DE8B4B9E59CA8E7BABFE692ADE694BE.html)
-- [毛驴县令之棒子老虎鸡：经典Flash游戏的规则与策略解析](https://tgax.cn/p-128979-E6AF9BE9A9B4E58EBFE4BBA4E4B98BE6A392E5AD90E88081E8998EE9B8A1.html)
-- [女儿和爸爸关系怎么填：职场档案与日常场景的填写指南](https://tgax.cn/p-128571-E5A5B3E584BFE5928CE788B8E788B8E585B3E7B3BBE6808EE4B988E5A1AB.html)
+- [让笨蛋妹妹变聪明的办法在线观看：全网可用资源与内容完整度对比](https://fvnu.cn/p-124809-E8AEA9E7ACA8E89B8BE5A6B9E5A6B9E58F98E881AAE6988EE79A84E58A9EE6B395E59CA8E7BABFE8A782E79C8B.html)
+- [妹妹的计谋在线观看：正版渠道与避坑指南](https://fvnu.cn/p-125577-E5A6B9E5A6B9E79A84E8AEA1E8B08BE59CA8E7BABFE8A782E79C8B.html)
+- [《让笨蛋妹妹变聪明的方法》剧集全集在线观看与剧情深度解析](https://fvnu.cn/p-125231-E8AEA9E7ACA8E89B8BE5A6B9E5A6B9E58F98E881AAE6988EE79A84E696B9E6B395E59CA8E7BABFE8A782E79C8B.html)
+- [为什么老用户都在寻找‘影音先锋资源’替代方案：完整功能与安全性深度测评](https://tgax.cn/p-72976-E5BDB1E99FB3E58588E9948BE8B584E6BA90.html)
+- [《咱们结婚吧》演员表：高圆圆与黄海波主演阵容全解析](http://tool.edatyu.cn/p-87582-E592B1E4BBACE7BB93E5A99AE590A7E6BC94E59198E8A1A8.html)
+- [欧美日韩国产一致性标准：认证体系差异与实操避坑](https://czxsdl.cn/p-107549-E6ACA7E7BE8EE697A5E99FA9E59BBDE4BAA7E4B880E887B4E680A7E6A087E58786.html)
+- [妹妹在线观看自：警惕非法资源背后的隐私泄露陷阱](https://fvnu.cn/p-123933-E5A6B9E5A6B9E59CA8E7BABFE8A782E79C8BE887AA.html)
+- [毛驴县令全集解析：为什么这部古装剧备受关注](https://fvnu.cn/p-120303-E6AF9BE9A9B4E58EBFE4BBA4E5858DE8B4B9E8A782E79C8BE585A8E99B86.html)
+- [女儿和爸爸完整看点盘点：亲子综艺里的真实情感与教育启示](https://tgax.cn/p-127449-E5A5B3E584BFE5928CE788B8E788B8E5AE8CE695B4E79C8BE782B9E79B98E782B9.html)
+- [女儿和爸爸结局深度解析：影视叙事中的情感闭环与人性真相](https://tgax.cn/p-127448-E5A5B3E584BFE5928CE788B8E788B8E7BB93E5B180E6B7B1E5BAA6E8A7A3E69E90.html)
