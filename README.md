@@ -79,5 +79,5 @@
 - [李建群：北京现代摄影双年展的幕后策展人与艺术脉络](https://duzvoiz.cn/p-75478-E69D8EE5BBBAE7BEA4.html)
 - [视频压缩工具推荐：FFmpeg与HandBrake实测对比](https://czxsdl.cn/p-133207-E8A786E9A291E58E8BE7BCA9E5B7A5E585B7E68EA8E88D90.html)
 - [男人日女人逼：生理结构与性行为的常见误区与健康认知](https://fvnu.cn/p-73895-E794B7E4BABAE697A5E5A5B3E4BABAE980BC.html)
-- [视频压缩工具app哪个好用？10年从业者避坑指南](https://fvnu.cn/p-133208-E8A786E9A291E58E8BE7BCA9E5B7A5E585B7app.html)
-- [1999年：中国电影转型之年的经典作品与时代印记](https://fvnu.cn/p-73695-1999.html)
+- [《清静经》到底是指什么？资深用户的避坑与真实对比](https://tgax.cn/p-74705-E6B885E99D99E7BB8F.html)
+- [小辣椒3代评测：参数、体验与同价位竞品全对比](https://tgax.cn/p-74629-E5B08FE8BEA3E6A4923.html)
