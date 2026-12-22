@@ -1,6 +1,6 @@
 # 免费在线计算器与高效实用软件教程库
 
-> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。（自动同步更新于 **2026-12-22**）
+> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。（自动同步更新于 **2026-12-23**）
 
 - 在线网页版直达：**[https://kkaaas.github.io/free-online-tools/](https://kkaaas.github.io/free-online-tools/)**
 - 最新收录与新站导航：**[https://kkaaas.github.io/free-online-tools/latest.html](https://kkaaas.github.io/free-online-tools/latest.html)**
@@ -66,18 +66,18 @@
 - [免费音乐下载软件横向对比：功能参数详解](http://tool.lrnmvo.cn/p-92359-f2-E5858DE8B4B9E4B88BE8BDBDE99FB3E4B990E8BDAFE4BBB6E69C89E593AAE4BA9BE6A8AAE59091E5AFB9E6AF94.html)
 - [微信转账转错人 versus 同类支付工具对比：费率、速度与退款机制](http://tool.vdmyyh.cn/p-98232-f2-E5BEAEE4BFA1E8BDACE8B4A6E8BDACE99499E4BA86E6808EE4B988E68A8AE992B1E5BC84E59B9EE69DA5E6A8AAE59091E5AFB9E6AF94.html)
 - [九星霸体诀txt使用教程与阅读体验技巧](http://tool.umvbsi.cn/p-108787-f2-E4B99DE6989FE99CB8E4BD93E8AF80E4B88BE8BDBDtxtE4BDBFE794A8E69599E7A88B.html)
-- [2024年上半年院线热映电影盘点与观影指南](http://tool.ysaxgb.cn/p-86458-E69C80E8BF91E4B88AE698A0E79A84E794B5E5BDB1.html)
+- [西游淫记：网络流传版本与原著真实关系的深度解析](http://tool.ysaxgb.cn/p-132809-E8A5BFE6B8B8E6B7ABE8AEB0.html)
 - [支付宝转账失误后的止付与纠纷处理真实流程](http://tool.bug9.cn/p-98237-f2-E694AFE4BB98E5AE9DE8BDACE8B4A6E99499E4BA86E6808EE4B988E58A9EE883BDE8A681E59B9EE69DA5E59097E6808EE4B988E98089.html)
 - [微信转账转错后的完整操作流程与常见问题解答](http://tool.srxdl.cn/p-98238-f2-E5BEAEE4BFA1E8BDACE8B4A6E8BDACE99499E4BA86E6808EE4B988E58A9EE4BDBFE794A8E69599E7A88B.html)
 - [女生跳舞入门：从零基础到自信登台的全流程指南](http://tool.xiaoguanggao.cn/p-130606-E5A5B3E7949FE8B7B3E8889E.html)
 - [中国食品报：从行业喉舌到数字化智库的转型实录](http://tool.lyspa.cn/p-131758-E4B8ADE59BBDE9A39FE59381E68AA5.html)
-- [《神探狄仁杰第五部》全新开播：剧情走向、演员阵容与观看指南](https://czxsdl.cn/p-71828-E7A59EE68EA2E78B84E4BB81E69DB0E7ACACE4BA94E983A8.html)
-- [老农民：从农村题材到年代剧的演变与争议](https://czxsdl.cn/p-73992-E88081E5869CE6B091.html)
-- [职场越战越勇的底层逻辑：从抗压到反脆弱的实战指南](https://czxsdl.cn/p-69688-E8B68AE68898E8B68AE58B87.html)
-- [鸡鸡对鸡鸡：从字面误解到真实的文化符号解析](https://czxsdl.cn/p-73667-E9B8A1E9B8A1E5AFB9E9B8A1E9B8A1.html)
-- [原神芭芭拉技能机制与圣遗物搭配详解](https://jqkmzmu.cn/p-75816-E88AADE88AADE68B89.html)
-- [我为什么放弃有色视频：三年摸索后的真实避坑指南](https://jqkmzmu.cn/p-71506-E69C89E889B2E8A786E9A291.html)
-- [从游戏机制到社会隐喻：「杀戮场」的三重演变](https://cvfrysr.cn/p-74052-E69D80E688AEE59CBA.html)
-- [丽柜美束核心误区：新手必看的三大避坑指南](https://ztuxama.cn/p-70686-E4B8BDE69F9CE7BE8EE69D9F.html)
-- [鬼灭之刃同人创作现状：从官方IP到粉丝自制的全景解析](https://ztuxama.cn/p-75964-E9ACBCE781ADE4B98BE58883E5908CE4BABA.html)
-- [好吊日视频：识别低质内容的关键标准与避坑指南](https://ztuxama.cn/p-75472-E5A5BDE5908AE697A5E8A786E9A291.html)
+- [《楼上楼下》这部港剧：剧情梗概、角色关系与观看顺序全解析](https://fvnu.cn/p-75165-E6A5BCE4B88AE6A5BCE4B88B.html)
+- [屌丝男士的生存图鉴：从职场尴尬到自我救赎的真实路径](https://fvnu.cn/p-75105-E5B18CE4B89DE794B7E5A3AB.html)
+- [久久涩：这部经典影片为何被反复提及与讨论](https://fvnu.cn/p-74924-E4B985E4B985E6B6A9.html)
+- [《杀戮者：从电竞名词到文化符号的完整解读》](https://fvnu.cn/p-74818-E69D80E688AEE88085.html)
+- [我和闺蜜的周末狂欢：去哪儿玩最不踩坑？](https://fvnu.cn/p-74670-E4B880E794B7E4B880E5A5B3.html)
+- [李建群：北京现代摄影双年展的幕后策展人与艺术脉络](https://duzvoiz.cn/p-75478-E69D8EE5BBBAE7BEA4.html)
+- [视频压缩工具推荐：FFmpeg与HandBrake实测对比](https://czxsdl.cn/p-133207-E8A786E9A291E58E8BE7BCA9E5B7A5E585B7E68EA8E88D90.html)
+- [男人日女人逼：生理结构与性行为的常见误区与健康认知](https://fvnu.cn/p-73895-E794B7E4BABAE697A5E5A5B3E4BABAE980BC.html)
+- [视频压缩工具app哪个好用？10年从业者避坑指南](https://fvnu.cn/p-133208-E8A786E9A291E58E8BE7BCA9E5B7A5E585B7app.html)
+- [1999年：中国电影转型之年的经典作品与时代印记](https://fvnu.cn/p-73695-1999.html)
