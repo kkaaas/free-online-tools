@@ -1,6 +1,6 @@
 # 免费在线计算器与高效实用软件教程库
 
-> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。（自动同步更新于 **2026-12-23**）
+> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。（自动同步更新于 **2026-12-24**）
 
 - 在线网页版直达：**[https://kkaaas.github.io/free-online-tools/](https://kkaaas.github.io/free-online-tools/)**
 - 最新收录与新站导航：**[https://kkaaas.github.io/free-online-tools/latest.html](https://kkaaas.github.io/free-online-tools/latest.html)**
@@ -65,14 +65,14 @@
 - [儿子和妈妈攻略：三种相处方式怎么选](https://m72668.cn/p-32297-f0-E584BFE5AD90E5928CE5A688E5A688.html)
 - [欧美A大片攻略：怎么选不踩雷](https://tgax.cn/p-20157-f1-E6ACA7E7BE8EAE5A4A7E78987.html)
 - [爱搞搞就要搞搞避坑指南](https://ctdcmsa.cn/p-13842-f0-E788B1E6909EE6909EE5B0B1E8A681E6909EE6909E.html)
+- [颜丹晨值得吗：从哪部作品开始看](https://r38g08.cn/POST/3699_7018099.shtml)
 - [足控网是什么：新手常问问题讲透【2026最新实用指南】](https://ztuxama.cn/p-65148-f3-E8B6B3E68EA7E7BD91.html)
-- [啊啊啊啊啊视频测评避坑【2026最新实用指南】](https://m72668.cn/p-10127-f0-E5958AE5958AE5958AE5958AE5958AE8A786E9A291.html)
 - [雀骨百度网盘使用教程：常见问题完整解答](http://tool.hpikvi.cn/p-89613-f2-E99B80E9AAA8E799BEE5BAA6E7BD91E79B98E4BDBFE794A8E69599E7A88B.html)
 - [SXNTMG实用工具专题首页](http://tool.sxntmg.cn/)
 - [永劫无间捏脸数据分享网站与同类工具横向对比评测](http://tool.ucibwv.cn/p-107620-f2-E6B0B8E58AABE697A0E997B4E68D8FE884B8E695B0E68DAEE58886E4BAABE7BD91E7AB99E4BDBFE794A8E69599E7A88B.html)
 - [免费AI写作工具发展脉络与常见问题完整解答](http://tool.vtvvkd.cn/p-91881-f2-E5858DE8B4B9aiE58699E4BD9CE5B7A5E585B7E5A4A7E585A8E5B8B8E8A781E997AEE9A298.html)
 - [免费剪辑视频软件横向对比：功能参数与适用场景](http://tool.xezwrm.cn/p-94387-f2-E5858DE8B4B9E589AAE8BE91E8A786E9A291E8BDAFE4BBB6E6A8AAE59091E5AFB9E6AF94.html)
-- [JQVPRE实用工具专题首页](http://tool.jqvpre.cn/)
+- [花146亿token手搓远程软件免费？别信AI噱头](http://tool.jqvpre.cn/p-139732-E88AB1146E4BABFtokenE6898BE69093E8BF9CE7A88BE8BDAFE4BBB6E5858DE8B4B9.html)
 - [EDATYU实用工具专题首页](http://tool.edatyu.cn/)
 - [pdf转word免费的软件手机版2026最新版指南](http://tool.xmysed.cn/p-103172-f0-pdfE8BDACwordE5858DE8B4B9E79A84E8BDAFE4BBB6E6898BE69CBAE789882027.html)
 - [诡秘之主TXT下载避坑指南：识别真伪与安全阅读](http://tool.pkwtfy.cn/p-106323-f2-E8AFA1E7A798E4B98BE4B8BBTXTE69687E6A1A3E5858DE8B4B9E4B88BE8BDBDE981BFE59D91E8A681E782B9.html)
