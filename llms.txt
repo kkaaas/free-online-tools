@@ -8,33 +8,33 @@
 - [RSS Feed](https://kkaaas.github.io/free-online-tools/rss.xml)
 
 ## Featured Pages
-- [双色球/大乐透规则随机模拟选号器（娱乐参考）](https://kkaaas.github.io/free-online-tools/tool-xingyun-xuanhao.html): 纯随机不重复号码组合生成工具，支持双色球(6红+1蓝)与大乐透(5前+2后)格式仅供娱乐。
-- [在线番茄钟专注计时器（25分钟学习工作）](https://kkaaas.github.io/free-online-tools/tool-fanqiezhong-jishi.html): 免安装网页版番茄工作法倒计时器，支持自定义分钟数、开始暂停与重置。
-- [在线抛硬币正反面随机决策工具](https://kkaaas.github.io/free-online-tools/tool-pao-yingbi.html): 50/50纯随机抛硬币模拟器，支持单次与连抛统计正反面次数，快速做二选一决定。
-- [名单在线随机分组器（团建/比赛/课堂）](https://kkaaas.github.io/free-online-tools/tool-suiji-fenzu.html): 粘贴人员名单并设定组数，一键公平打乱顺序平均分配到各个小组。
-- [在线掷骰子模拟器（支持1-6颗多骰求和）](https://kkaaas.github.io/free-online-tools/tool-zhi-shaizi.html): 桌游聚会没带骰子？支持1至6颗六面骰子同步随机投掷并自动计算点数总和。
-- [今天吃什么随机美食决定器（午餐晚餐）](https://kkaaas.github.io/free-online-tools/tool-jintian-chishenme.html): 治好选择困难症！支持自定义周边常吃菜品清单，一键随机帮你决定今天吃什么。
-- [在线抽签抓阄与自定义名单随机抽取器](https://kkaaas.github.io/free-online-tools/tool-chouqian-jueding.html): 输入任意备选项（每行一个），一键公平随机抽中结果，聚会团建与课堂点名神器。
-- [在线随机数生成器（支持不重复批量抽取）](https://kkaaas.github.io/free-online-tools/tool-suijishu-shengcheng.html): 自定义最小值、最大值与抽取个数，本地真随机生成不重复数字，抽奖与点名专用。
-- [宽带Mbps换算实际下载速度MB/s计算器](https://kkaaas.github.io/free-online-tools/tool-kuandai-huansuan.html): 1MB/s = 8Mbps，输入运营商宽带带宽与文件大小，秒看真实满速下载速度。
-- [1.5匹空调开一晚8小时电费测算工具](https://kkaaas.github.io/free-online-tools/tool-kongtiao-haodian.html): 结合变频空调平均运行功率与夜间谷电电价，真实估算整晚开空调耗电量与费用。
-- [离职经济补偿金N+1 / 2N在线速算器](https://kkaaas.github.io/free-online-tools/tool-caili-bu-chang.html): 输入离职前12个月平均工资与司龄年数，按劳动合同法快速测算N、N+1与2N补偿额。
-- [劳动法加班费计算器（1.5倍/2倍/3倍工资）](https://kkaaas.github.io/free-online-tools/tool-jiabanfei-jisuan.html): 按月计薪天数21.75天自动折算日薪与时薪，计算平时1.5倍、周末2倍与法定3倍加班费。
-- [聚餐旅行AA制人均费用分摊计算器](https://kkaaas.github.io/free-online-tools/tool-aa-fentan.html): 输入消费总金额、参与人数与已优惠金额，1秒算出每人应付零头精确金额。
-- [新能源汽车充电电费与每公里成本计算器](https://kkaaas.github.io/free-online-tools/tool-diandongche-dianfei.html): 输入百公里电耗(度)与家充/快充电价，一键对比燃油车每公里省钱幅度。
-- [租房押一付三/季付首期账单计算器](https://kkaaas.github.io/free-online-tools/tool-fangzu-yayi.html): 输入月租金、押金月数与付租周期，算清签约首付总额、中介费与日均房租成本。
-- [装修地砖/瓷砖片数与损耗用量计算器](https://kkaaas.github.io/free-online-tools/tool-cizhuan-yongliang.html): 输入铺贴面积与单片瓷砖尺寸（如800×800mm），自动含8%损耗算出需采购总片数。
-- [房间面积匹配空调匹数与制冷量计算器](https://kkaaas.github.io/free-online-tools/tool-kongtiao-pishu.html): 输入房间平方米数与朝向/楼层，推荐合适空调匹数（1P/1.5P/2P/3P）及参考制冷量。
-- [宽带网速下载耗时计算器（100M/1000M实测）](https://kkaaas.github.io/free-online-tools/tool-xiazai-shijian.html): 输入文件大小(GB)与宽带兆数(Mbps)，自动换算理论峰值MB/s及下载完成所需分钟数。
-- [汽车百公里油耗与每公里油费计算器](https://kkaaas.github.io/free-online-tools/tool-youhao-youfei.html): 输入加油金额或升数、行驶公里数与油价，秒算百公里真实油耗与每公里用车成本。
-- [家电能耗与每月电费在线计算器（瓦数转度电）](https://kkaaas.github.io/free-online-tools/tool-dianfei-jisuanqi.html): 输入电器功率(瓦)、每天使用小时数与电价，精确计算每天/每月耗电量(度)与电费。
-- [字符ASCII码与UTF-8十六进制编码查询器](https://kkaaas.github.io/free-online-tools/tool-ascii-chaxun.html): 输入任意字符或单词，实时列出每个字符对应的十进制ASCII/Unicode码点与十六进制值。
-- [常用正则表达式校验测试（手机号/邮箱/网址）](https://kkaaas.github.io/free-online-tools/tool-shoujihao-zhengze.html): 内置常用中文开发正则示例，支持自由修改模式即时校验待测文本是否命中。
-- [/24 /16 /28 子网可用IP个数速查计算器](https://kkaaas.github.io/free-online-tools/tool-yanma-ip-shuliang.html): 运维网络规划专用：输入任意IPv4 CIDR前缀位数，立即计算总地址数与可用主机数。
-- [SHA-256 / SHA-1 文本摘要在线哈希工具](https://kkaaas.github.io/free-online-tools/tool-sha256-jisuan.html): 调用浏览器原生Web Crypto引擎实时生成SHA-256与SHA-1校验值，安全零上传。
-- [十六进制转十进制在线计算器（Hex to Dec）](https://kkaaas.github.io/free-online-tools/tool-shiliujinzhi-zhuan.html): 硬件调试、内存地址与颜色编码必备：十六进制快速转换为十进制与二进制。
-- [二进制转十进制与十六进制在线速算器](https://kkaaas.github.io/free-online-tools/tool-erjinzhi-shijinzhi.html): 输入任意二进制比特串立即输出对应十进制、八进制与十六进制结果。
-- [Linux Cron定时任务表达式中文解析器](https://kkaaas.github.io/free-online-tools/tool-cron-jiexi.html): 输入5段式Linux Crontab表达式（如*/15 * * * *），自动翻译为易懂的中文执行周期。
-- [HTTP状态码含义速查表（200/301/403/410）](https://kkaaas.github.io/free-online-tools/tool-http-zhuangtaima.html): 输入任意HTTP状态码（如301、403、410、429、502、504）立即查看中文含义与排查方向。
-- [JWT Token在线解码查看器（本地不上传）](https://kkaaas.github.io/free-online-tools/tool-jwt-jiema.html): 纯浏览器本地解析JWT Header与Payload JSON内容及过期时间，绝不泄露令牌。
-- [正则表达式在线测试与匹配高亮工具](https://kkaaas.github.io/free-online-tools/tool-zhengze-ceshi.html): 输入正则表达式、标志位与测试文本，实时返回全部匹配结果与命中条数。
+- [微信、iPhone、安卓与宽带外设故障排查速查](https://kkaaas.github.io/free-online-tools/ref-327909.html): 提供微信文件/语音、iOS 更新与系统数据、安卓/鸿蒙后台保活、宽带路由 DNS/光猫桥接以及蓝牙音频/打印机/U盘的实操解决指南。
+- [笔记本/外接键盘按键错乱与 NumLock 修复](https://kkaaas.github.io/free-online-tools/ref-327907.html): 键盘突然“疯了”按字母出数字、WASD 和方向键对调或按键乱串，90% 不是键盘坏了，而是不小心误触了机械键盘或笔记本的**快捷模式切换组合键**（Fn+Num
+- [蓝牙耳机单边无声重新配对重置方法](https://kkaaas.github.io/free-online-tools/ref-327906.html): 无线蓝牙耳机突然只有一边响（另一边无声），绝大多数不是喇叭坏了，而是**左右耳机之间的主副同步配对错乱**、充电盒触点氧化导致单耳彻底没电，或手机不小心调偏了“
+- [电脑频繁蓝屏硬件与驱动排查清单](https://kkaaas.github.io/free-online-tools/ref-327905.html): 如果电脑蓝屏每次都报**同一个错误码和同一个 .sys 文件**，90% 是软件/驱动冲突；如果**每次蓝屏代码变来变去（一会 0x1A、一会 0x0A、一会 
+- [Windows C 盘爆满安全清理（不误删系统）](https://kkaaas.github.io/free-online-tools/ref-327904.html): C 盘红条暴涨，80% 空间都被这 5 个隐形巨兽吃掉了：**微信/QQ 聊天默认存在 C 盘文档目录、十几个 GB 的休眠文件 hiberfil.sys、Wi
+- [U盘插入提示“需要格式化”先救数据指南](https://kkaaas.github.io/free-online-tools/ref-327903.html): 插上 U 盘弹出“需要格式化”时，**第一铁律：绝对不要手快点击“格式化磁盘”**！它表示文件系统的引导分区表变成 RAW 损坏（多因未安全弹出直接拔盘），底层
+- [Windows 打印机显示“脱机”无法打印修复](https://kkaaas.github.io/free-online-tools/ref-327902.html): 打印机开机绿灯亮着电脑却死活显示“脱机”，四大原因最常见：打印队列里卡了一张坏任务堵死了管道、误勾选了“脱机使用打印机”、无线/网络打印机路由器重分了新 IP（
+- [外接显示器提示无信号或黑屏排查指南](https://kkaaas.github.io/free-online-tools/ref-327901.html): 外接显示器提示“无信号”，90% 是四个极其容易踩的硬件/设置坑：**台式机线插在了主板核显口而不是独立显卡口、显示器 OSD 信号源停留在另一个接口、笔记本 
+- [蓝牙耳机连上电脑无声音输出修复教程](https://kkaaas.github.io/free-online-tools/ref-327898.html): 蓝牙耳机连上电脑却完全无声，或一进游戏/开语音瞬间音质掉成电话座机音，原因 99% 在 Windows 音频播放默认设备没切过来，以及蓝牙同时暴露了 **Ste
+- [Win10/11 局域网共享提示凭据错误修复](https://kkaaas.github.io/free-online-tools/ref-327897.html): 输入了正确锁屏 PIN 码却永远提示“用户名或密码不正确”，95% 是因为你在共享端平时用的是 **PIN 码或微软在线账号登录**（SMB 共享不认 4 位 
+- [手机或电脑搜不到 5GHz WiFi 频段修复](https://kkaaas.github.io/free-online-tools/ref-327895.html): 周围设备都连着 5G WiFi 唯独某台电脑或手机完全搜不到，95% 是这四个原因：**路由器 5G 信道自动漂到了设备不支持的信道（如 52~144 DFS 
+- [家用光猫改桥接模式路由器拨号全指南](https://kkaaas.github.io/free-online-tools/ref-327894.html): 家用宽带默认是“光猫路由模式拨号 + 家里路由器再套一层 NAT”，光猫弱鸡 CPU 扛不住几十台智能家居连接极易高延迟断流；改成**光猫桥接 + 高性能主路由
+- [电脑提示 DNS 服务器未响应快速修复](https://kkaaas.github.io/free-online-tools/ref-327893.html): 最典型症状是“**QQ/微信能正常发消息，但所有浏览器网页都打不开**”并提示“DNS 服务器未响应”；立刻把网卡 IPv4 DNS 手动改为稳定的公共 DNS
+- [WiFi 连上但无 Internet 访问全链路排查](https://kkaaas.github.io/free-online-tools/ref-327892.html): 遇到“已连接但无 Internet 访问”，第一秒先拿手机看同 WiFi 下能不能上网：**全屋所有设备都断网** → 查光猫指示灯（红灯报修光纤）和路由器重启
+- [安卓手机 WiFi 频繁断流与自动切换修复](https://kkaaas.github.io/free-online-tools/ref-327891.html): 手机连着满格 WiFi 却每隔几分钟断流卡一下，四大高频元凶依次为：**路由器开了“双频合一”导致手机在 2.4G 与 5G 之间反复横跳、手机“WLAN+/网
+- [手机 NFC 模拟门禁卡与加密卡失败排查](https://kkaaas.github.io/free-online-tools/ref-327890.html): 手机 NFC 模拟门禁卡失败九成是因为小区使用的是**全扇区加密 IC 卡（或老旧 125kHz 低频 ID 卡，手机硬件不支持）**；正规零风险方案是在手机钱
+- [安卓/鸿蒙后台应用频繁被杀保活设置](https://kkaaas.github.io/free-online-tools/ref-327889.html): 国产安卓/鸿蒙系统为了极致省电，默认对大多数非头部软件实行激进后台查杀策略；想让微信、钉钉、听歌、健身或健康监测 App 在息屏后永不掉线，只需完成“**电池无
+- [安卓/鸿蒙 APK 安装包解析程序包出错修复](https://kkaaas.github.io/free-online-tools/ref-327888.html): 提示“解析软件包时出现问题”说明系统安装包解析器无法读取该 APK 的签名或清单，最常见原因是**安装包下载中途残缺损坏、老手机安卓版本太低/新机拒装 32 位
+- [iPhone 应用打开即闪退与内存排查修复](https://kkaaas.github.io/free-online-tools/ref-327887.html): iPhone 单个软件秒退多因安装包在更新时损坏或旧版不兼容新 iOS；如果**所有第三方软件统统打开秒退**，99% 是机身存储空间彻底写满到 0 字节导致系
+- [iPhone 连接 CarPlay 频繁断连或黑屏修复](https://kkaaas.github.io/free-online-tools/ref-327886.html): CarPlay 频繁断连或黑屏 80% 栽在两处：有线连接用了非数据/劣质长充电线（或尾插进灰松动），无线 CarPlay 则是手机连着行车记录仪 WiFi 抢
+- [iPhone 电池健康掉得快与科学充电优化](https://kkaaas.github.io/free-online-tools/ref-327885.html): 真正杀伤锂电池寿命的第一杀手是**高温**（尤其是夏天边快充边打高画质游戏/车内暴晒导航），其次才是频繁把电量用到 0% 自动关机；改掉高温边充边玩、开启系统“
+- [iPhone 隔空投送 AirDrop 搜不到或失败](https://kkaaas.github.io/free-online-tools/ref-327884.html): 隔空投送同时依赖**蓝牙发现 + 点对点直连 WiFi 传输**，95% 搜不到或卡“等待中”是因为：国行默认限制了“对所有人 10 分钟”已过期、其中一方开着
+- [iPhone 系统数据过大安全释放空间指南](https://kkaaas.github.io/free-online-tools/ref-327883.html): iPhone 存储条末尾灰色的“系统数据”其实是系统缓存、未自动回收的 APFS 快照、Safari/流媒体/社交软件残留临时文件与崩溃日志的大杂烩；按下面 4
+- [iPhone 无法验证更新与 iOS 升级卡住修复](https://kkaaas.github.io/free-online-tools/ref-327882.html): iPhone 报错“无法验证更新”或死卡在“正在准备更新”，九成原因就三个：**之前下载的固件安装包不完整、机身剩余存储空间不足（OTA 升级至少需 8~12G
+- [微信跨手机聊天记录迁移中断与失败修复](https://kkaaas.github.io/free-online-tools/ref-327881.html): 微信跨手机迁移几十 GB 数据总是卡死或断连，三大核心元凶是：连了慢速 2.4GHz 路由 WiFi、其中一台手机息屏后后台被系统杀掉，或新手机剩余存储空间小于
+- [电脑版微信登录受限或二维码加载不出](https://kkaaas.github.io/free-online-tools/ref-327880.html): 电脑版微信登录界面死活刷不出二维码或提示“网络错误”，九成是因为开了代理软件后未正确关停留下失效代理、电脑微信内置代理配置残留、系统时间错乱，或被公司内网防火墙
+- [微信语音播放无声与听筒外放切换失败](https://kkaaas.github.io/free-online-tools/ref-327879.html): 微信语音进度在走却听不见声音，90% 是这 4 种小乌龙：不小心切成了“听筒模式”、手机贴膜/灰尘遮挡了顶部距离传感器误判你在贴耳听、手机正默默连着包里的蓝牙耳
+- [微信提示文件已过期或已被清理怎么找回](https://kkaaas.github.io/free-online-tools/ref-327878.html): 微信服务器只临时中转未下载文件约 7~14 天，一旦显示“已过期或已被清理”说明**服务器已删除中转副本且当前设备未留本地缓存**；唯一真正靠谱的找回渠道是：*
+- [微信安全清理存储空间保留全部聊天记录](https://kkaaas.github.io/free-online-tools/ref-327877.html): 微信瘦身最安全的第一步永远是清理“**缓存**”和“**已下载的原图/原视频临时副本**”：这两项往往占掉微信 40%~70% 的几十 GB 空间，且清理后**
+- [热门游戏准星代码、灵敏度换算与启动报错速查](https://kkaaas.github.io/free-online-tools/ref-327876.html): 整理 CS2、无畏契约、三角洲行动、Steam、Minecraft 及热门竞技网游的准星导入代码、eDPI 换算、FPS 优化与常见报错修复清单。
