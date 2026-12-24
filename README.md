@@ -76,7 +76,7 @@
 - [EDATYU实用工具专题首页](http://tool.edatyu.cn/)
 - [pdf转word免费的软件手机版2026最新版指南](http://tool.xmysed.cn/p-103172-f0-pdfE8BDACwordE5858DE8B4B9E79A84E8BDAFE4BBB6E6898BE69CBAE789882027.html)
 - [诡秘之主TXT下载避坑指南：识别真伪与安全阅读](http://tool.pkwtfy.cn/p-106323-f2-E8AFA1E7A798E4B98BE4B8BBTXTE69687E6A1A3E5858DE8B4B9E4B88BE8BDBDE981BFE59D91E8A681E782B9.html)
-- [微信封号了没有好友怎么解封：申诉与客服的真实路径](http://tool.tvxwxq.cn/p-98227-E5BEAEE4BFA1E5B081E58FB7E4BA86E6B2A1E69C89E5A5BDE58F8BE6808EE4B988E8A7A3E5B081.html)
+- [TVXWXQ实用工具专题首页](http://tool.tvxwxq.cn/)
 - [亚洲最大网站排名：流量、技术与商业价值的多维解析](http://tool.engfbu.cn/p-141251-E4BA9AE6B4B2E69C80E5A4A7E7BD91E7AB99.html)
 - [XGOBAB实用工具专题首页](http://tool.xgobab.cn/)
 - [免费音乐下载软件横向对比：功能参数详解](http://tool.lrnmvo.cn/p-92359-f2-E5858DE8B4B9E4B88BE8BDBDE99FB3E4B990E8BDAFE4BBB6E69C89E593AAE4BA9BE6A8AAE59091E5AFB9E6AF94.html)
