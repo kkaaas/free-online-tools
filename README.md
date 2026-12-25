@@ -1,6 +1,6 @@
 # 免费在线计算器与高效实用软件教程库
 
-> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。（自动同步更新于 **2026-12-25**）
+> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。（自动同步更新于 **2026-12-26**）
 
 - 在线网页版直达：**[https://kkaaas.github.io/free-online-tools/](https://kkaaas.github.io/free-online-tools/)**
 - 最新收录与新站导航：**[https://kkaaas.github.io/free-online-tools/latest.html](https://kkaaas.github.io/free-online-tools/latest.html)**
@@ -72,12 +72,12 @@
 - [李佳航后悔没要陈赫送的电脑教学视频：一段被误读的综艺梗](http://tool.ucibwv.cn/p-150651-E69D8EE4BDB3E888AAE5908EE68294E6B2A1E8A681E99988E8B5ABE98081E79A84E794B5E88491E69599E5ADA6E8A786E9A291.html)
 - [免费AI写作工具发展脉络与常见问题完整解答](http://tool.vtvvkd.cn/p-91881-f2-E5858DE8B4B9aiE58699E4BD9CE5B7A5E585B7E5A4A7E585A8E5B8B8E8A781E997AEE9A298.html)
 - [免费剪辑视频软件横向对比：功能参数与适用场景](http://tool.xezwrm.cn/p-94387-f2-E5858DE8B4B9E589AAE8BE91E8A786E9A291E8BDAFE4BBB6E6A8AAE59091E5AFB9E6AF94.html)
-- [嗯啊网站是什么？揭秘其背后的真实性质与行业真相](http://tool.jqvpre.cn/p-141272-E597AFE5958AE7BD91E7AB99.html)
+- [JQVPRE实用工具专题首页](http://tool.jqvpre.cn/)
 - [李佳航后悔没要陈赫送的电脑怎么办：细节与避坑实录](http://tool.edatyu.cn/p-151522-E69D8EE4BDB3E888AAE5908EE68294E6B2A1E8A681E99988E8B5ABE98081E79A84E794B5E88491E6808EE4B988E58A9E.html)
 - [pdf转word免费的软件手机版2026最新版指南](http://tool.xmysed.cn/p-103172-f0-pdfE8BDACwordE5858DE8B4B9E79A84E8BDAFE4BBB6E6898BE69CBAE789882027.html)
 - [诡秘之主TXT下载避坑指南：识别真伪与安全阅读](http://tool.pkwtfy.cn/p-106323-f2-E8AFA1E7A798E4B98BE4B8BBTXTE69687E6A1A3E5858DE8B4B9E4B88BE8BDBDE981BFE59D91E8A681E782B9.html)
 - [揭秘视频去除水印软件：免费工具与专业方案的真实对比](http://tool.tvxwxq.cn/p-145617-E8A786E9A291E58EBBE999A4E6B0B4E58DB0E8BDAFE4BBB6.html)
-- [李佳航后悔没要陈赫送的电脑配置优化：一线演员的硬件尴尬与行业潜规则](http://tool.engfbu.cn/p-151543-E69D8EE4BDB3E888AAE5908EE68294E6B2A1E8A681E99988E8B5ABE98081E79A84E794B5E88491E9858DE7BDAEE4BC98E58C96E6808EE4B988E6A0B7.html)
+- [ENGFBU实用工具专题首页](http://tool.engfbu.cn/)
 - [能看的网站：2024年未被主流算法屏蔽的10大高质量资源盘点](http://tool.xgobab.cn/p-141808-E883BDE79C8BE79A84E7BD91E7AB99.html)
 - [免费音乐下载软件横向对比：功能参数详解](http://tool.lrnmvo.cn/p-92359-f2-E5858DE8B4B9E4B88BE8BDBDE99FB3E4B990E8BDAFE4BBB6E69C89E593AAE4BA9BE6A8AAE59091E5AFB9E6AF94.html)
 - [VDMYYH实用工具专题首页](http://tool.vdmyyh.cn/)
