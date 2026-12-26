@@ -45,9 +45,9 @@
 - [原神电脑端闪退与 DX11/着色器报错修复](https://kkaaas.github.io/free-online-tools/ref-327875.html) — [原文直达](https://kqhwd.cn/ref-game-genshin-crash-dx11.html)
 - [Word 奇偶页不同页眉与首页隐藏页眉](https://kkaaas.github.io/free-online-tools/ref-327838.html) — [原文直达](https://qqcqb.cn/ref-word-odd-even-headers.html)
 - [金额数字与 HTTP URL 提取正则表达式](https://kkaaas.github.io/free-online-tools/ref-327801.html) — [原文直达](https://ezsnjlp.cn/ref-regex-amount-url.html)
-- [MySQL ERROR 1055 ONLY_FULL_GROUP_BY 修复](https://kkaaas.github.io/free-online-tools/ref-327764.html) — [原文直达](https://mz0m72.cn/ref-mysql-err-1055-only-full-group-by.html)
 - [应用程序无法正常启动 0xc0000142 修复](https://kkaaas.github.io/free-online-tools/ref-327723.html) — [原文直达](https://rpkkrdu.cn/ref-win-err-0xc0000142.html)
 - [二胎养第二只猫“科学气味隔离磨合 4 阶段”（避免打架应激尿闭！）](https://kkaaas.github.io/free-online-tools/ref-331805.html) — [原文直达](https://eocgqfb.cn/ref-lf-pet-multi-cat-intro.html)
+- [微信“删除好友”vs“拉黑（加入黑名单）”vs“仅聊天”区别与安静清人](https://kkaaas.github.io/free-online-tools/ref-331758.html) — [原文直达](https://vicfys.cn/ref-lf-phn-wechat-block-del.html)
 
 ## 全网合作新站与专题索引
 
@@ -69,7 +69,7 @@
 - [啊啊啊啊啊视频测评避坑【2026最新实用指南】](https://m72668.cn/p-10127-f0-E5958AE5958AE5958AE5958AE5958AE8A786E9A291.html)
 - [雀骨百度网盘使用教程：常见问题完整解答](http://tool.hpikvi.cn/p-89613-f2-E99B80E9AAA8E799BEE5BAA6E7BD91E79B98E4BDBFE794A8E69599E7A88B.html)
 - [电脑录屏软件免费的有哪些？实测推荐与避坑指南](http://tool.sxntmg.cn/p-150427-E794B5E88491E5BD95E5B18FE8BDAFE4BBB6E5858DE8B4B9E79A84E69C89E593AAE4BA9B.html)
-- [李佳航后悔没要陈赫送的电脑教学视频：一段被误读的综艺梗](http://tool.ucibwv.cn/p-150651-E69D8EE4BDB3E888AAE5908EE68294E6B2A1E8A681E99988E8B5ABE98081E79A84E794B5E88491E69599E5ADA6E8A786E9A291.html)
+- [UCIBWV实用工具专题首页](http://tool.ucibwv.cn/)
 - [免费AI写作工具发展脉络与常见问题完整解答](http://tool.vtvvkd.cn/p-91881-f2-E5858DE8B4B9aiE58699E4BD9CE5B7A5E585B7E5A4A7E585A8E5B8B8E8A781E997AEE9A298.html)
 - [免费剪辑视频软件横向对比：功能参数与适用场景](http://tool.xezwrm.cn/p-94387-f2-E5858DE8B4B9E589AAE8BE91E8A786E9A291E8BDAFE4BBB6E6A8AAE59091E5AFB9E6AF94.html)
 - [JQVPRE实用工具专题首页](http://tool.jqvpre.cn/)
