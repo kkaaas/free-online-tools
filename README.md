@@ -1,6 +1,6 @@
 # 免费在线计算器与高效实用软件教程库
 
-> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。（自动同步更新于 **2026-12-29**）
+> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。（自动同步更新于 **2026-12-30**）
 
 - 在线网页版直达：**[https://kkaaas.github.io/free-online-tools/](https://kkaaas.github.io/free-online-tools/)**
 - 最新收录与新站导航：**[https://kkaaas.github.io/free-online-tools/latest.html](https://kkaaas.github.io/free-online-tools/latest.html)**
@@ -73,7 +73,7 @@
 - [免费AI写作工具发展脉络与常见问题完整解答](http://tool.vtvvkd.cn/p-91881-f2-E5858DE8B4B9aiE58699E4BD9CE5B7A5E585B7E5A4A7E585A8E5B8B8E8A781E997AEE9A298.html)
 - [免费剪辑视频软件横向对比：功能参数与适用场景](http://tool.xezwrm.cn/p-94387-f2-E5858DE8B4B9E589AAE8BE91E8A786E9A291E8BDAFE4BBB6E6A8AAE59091E5AFB9E6AF94.html)
 - [JQVPRE实用工具专题首页](http://tool.jqvpre.cn/)
-- [Word文档批量删除空行，多数人第一步就做错了](http://tool.edatyu.cn/p-168815-wordE69687E6A1A3E689B9E9878FE588A0E999A4E7A9BAE8A18C.html)
+- [三角洲行动电脑画质帧率优化下载：老用户实测与硬件配置避坑指南](http://tool.edatyu.cn/p-170685-E4B889E8A792E6B4B2E8A18CE58AA8E794B5E88491E794BBE8B4A8E5B8A7E78E87E4BC98E58C96E4B88BE8BDBD.html)
 - [pdf转word免费的软件手机版2026最新版指南](http://tool.xmysed.cn/p-103172-f0-pdfE8BDACwordE5858DE8B4B9E79A84E8BDAFE4BBB6E6898BE69CBAE789882027.html)
 - [诡秘之主TXT下载避坑指南：识别真伪与安全阅读](http://tool.pkwtfy.cn/p-106323-f2-E8AFA1E7A798E4B98BE4B8BBTXTE69687E6A1A3E5858DE8B4B9E4B88BE8BDBDE981BFE59D91E8A681E782B9.html)
 - [揭秘视频去除水印软件：免费工具与专业方案的真实对比](http://tool.tvxwxq.cn/p-145617-E8A786E9A291E58EBBE999A4E6B0B4E58DB0E8BDAFE4BBB6.html)
