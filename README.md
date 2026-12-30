@@ -1,6 +1,6 @@
 # 免费在线计算器与高效实用软件教程库
 
-> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。（自动同步更新于 **2026-12-30**）
+> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。（自动同步更新于 **2026-12-31**）
 
 - 在线网页版直达：**[https://kkaaas.github.io/free-online-tools/](https://kkaaas.github.io/free-online-tools/)**
 - 最新收录与新站导航：**[https://kkaaas.github.io/free-online-tools/latest.html](https://kkaaas.github.io/free-online-tools/latest.html)**
@@ -62,17 +62,17 @@
 - [久草资源福利推荐：新手从零开始](https://czxsdl.cn/9Rrw9.html)
 - [邬君梅避坑：看懂角色塑造的三组对比](https://czxsdl.cn/05258.html)
 - [颜丹晨值得吗：从哪部作品开始看](https://r38g08.cn/POST/3699_7018099.shtml)
+- [逼逼网站真实使用体验与功能深度评测：为什么它能成为行业内的热门选择](https://tyvmmpa.cn/p-135996-E980BCE980BCE7BD91E7AB99.html)
+- [2027手机数据免费恢复新工具实测：三大真实功能解析](http://tool.engfbu.cn/rwbml/ilnv4fp5.shtml)
 - [一边摸一边舔怎么用才舒服【2026最新实用指南】](https://m72668.cn/p-20815-f0-E4B880E8BEB9E691B8E4B880E8BEB9E88894.html)
 - [欧美A大片攻略：怎么选不踩雷](https://tgax.cn/p-20157-f1-E6ACA7E7BE8EAE5A4A7E78987.html)
 - [足控网是什么：新手常问问题讲透【2026最新实用指南】](https://ztuxama.cn/p-65148-f3-E8B6B3E68EA7E7BD91.html)
-- [在线抛硬币正反面随机决策工具（一键结果测算） - czxsdl](https://czxsdl.cn/tool-pao-yingbi.html)
-- [百分比增长率与同比环比在线计算器（手机电脑通用） - hjecwsc](https://hjecwsc.cn/tool-baifenbi-zengzhang.html)
 - [雀骨百度网盘使用教程：常见问题完整解答](http://tool.hpikvi.cn/p-89613-f2-E99B80E9AAA8E799BEE5BAA6E7BD91E79B98E4BDBFE794A8E69599E7A88B.html)
-- [CPU与显卡重要性博弈：买电脑前必须问自己的真实需求](http://tool.sxntmg.cn/p-171671-cpuE9878DE8A681E8BF98E698AFE698BEE58DA1E69BB4E9878DE8A681.html)
+- [多开微信电脑版的底层逻辑与三种主流方案实测对比](http://tool.sxntmg.cn/p-173208-E5A49AE5BC80E5BEAEE4BFA1E794B5E88491E78988.html)
 - [电脑提速方法有哪些：从硬件瓶颈到系统优化的真实解法](http://tool.ucibwv.cn/p-150319-E794B5E88491E68F90E9809FE696B9E6B395E69C89E593AAE4BA9B.html)
 - [免费AI写作工具发展脉络与常见问题完整解答](http://tool.vtvvkd.cn/p-91881-f2-E5858DE8B4B9aiE58699E4BD9CE5B7A5E585B7E5A4A7E585A8E5B8B8E8A781E997AEE9A298.html)
 - [免费剪辑视频软件横向对比：功能参数与适用场景](http://tool.xezwrm.cn/p-94387-f2-E5858DE8B4B9E589AAE8BE91E8A786E9A291E8BDAFE4BBB6E6A8AAE59091E5AFB9E6AF94.html)
-- [JQVPRE实用工具专题首页](http://tool.jqvpre.cn/)
+- [什么CPU和显卡最适合玩游戏？搞懂瓶颈再掏钱](http://tool.jqvpre.cn/p-173259-E4BB80E4B988cpuE5928CE698BEE58DA1E69C80E98082E59088E78EA9E6B8B8E6888F.html)
 - [cpu和显卡哪个对游戏影响大：核心瓶颈与选购实战指南](http://tool.edatyu.cn/p-172234-cpuE5928CE698BEE58DA1E593AAE4B8AAE5AFB9E6B8B8E6888FE5BDB1E5938DE5A4A7.html)
 - [pdf转word免费的软件手机版2026最新版指南](http://tool.xmysed.cn/p-103172-f0-pdfE8BDACwordE5858DE8B4B9E79A84E8BDAFE4BBB6E6898BE69CBAE789882027.html)
 - [诡秘之主TXT下载避坑指南：识别真伪与安全阅读](http://tool.pkwtfy.cn/p-106323-f2-E8AFA1E7A798E4B98BE4B8BBTXTE69687E6A1A3E5858DE8B4B9E4B88BE8BDBDE981BFE59D91E8A681E782B9.html)
