@@ -1,6 +1,6 @@
 # 免费在线计算器与高效实用软件教程库
 
-> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。（自动同步更新于 **2026-12-31**）
+> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。（自动同步更新于 **2027-01-01**）
 
 - 在线网页版直达：**[https://kkaaas.github.io/free-online-tools/](https://kkaaas.github.io/free-online-tools/)**
 - 最新收录与新站导航：**[https://kkaaas.github.io/free-online-tools/latest.html](https://kkaaas.github.io/free-online-tools/latest.html)**
@@ -77,7 +77,7 @@
 - [pdf转word免费的软件手机版2026最新版指南](http://tool.xmysed.cn/p-103172-f0-pdfE8BDACwordE5858DE8B4B9E79A84E8BDAFE4BBB6E6898BE69CBAE789882027.html)
 - [诡秘之主TXT下载避坑指南：识别真伪与安全阅读](http://tool.pkwtfy.cn/p-106323-f2-E8AFA1E7A798E4B98BE4B8BBTXTE69687E6A1A3E5858DE8B4B9E4B88BE8BDBDE981BFE59D91E8A681E782B9.html)
 - [揭秘视频去除水印软件：免费工具与专业方案的真实对比](http://tool.tvxwxq.cn/p-145617-E8A786E9A291E58EBBE999A4E6B0B4E58DB0E8BDAFE4BBB6.html)
-- [绝区零最低电脑配置要求：低端电脑能流畅玩吗？实测参数与避坑指南](http://tool.engfbu.cn/p-175477-E7BB9DE58CBAE99BB6E69C80E4BD8EE794B5E88491E9858DE7BDAEE8A681E6B182.html)
+- [和平精英吃cpu还是显卡：性能瓶颈到底在哪里](http://tool.engfbu.cn/p-176208-E5928CE5B9B3E7B2BEE88BB1E59083cpuE8BF98E698AFE698BEE58DA1.html)
 - [怎么去水印才不留痕？2024年主流工具实测对比](http://tool.xgobab.cn/p-174906-E6808EE4B988E58EBBE6B0B4E58DB0.html)
 - [免费音乐下载软件横向对比：功能参数详解](http://tool.lrnmvo.cn/p-92359-f2-E5858DE8B4B9E4B88BE8BDBDE99FB3E4B990E8BDAFE4BBB6E69C89E593AAE4BA9BE6A8AAE59091E5AFB9E6AF94.html)
 - [VDMYYH实用工具专题首页](http://tool.vdmyyh.cn/)
