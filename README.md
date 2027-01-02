@@ -1,6 +1,6 @@
 # 免费在线计算器与高效实用软件教程库
 
-> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。（自动同步更新于 **2027-01-02**）
+> 汇聚房贷月供、个税退税、人民币大写、单位换算、BMI、JSON格式化等32个免安装在线工具与软件攻略。（自动同步更新于 **2027-01-03**）
 
 - 在线网页版直达：**[https://kkaaas.github.io/free-online-tools/](https://kkaaas.github.io/free-online-tools/)**
 - 最新收录与新站导航：**[https://kkaaas.github.io/free-online-tools/latest.html](https://kkaaas.github.io/free-online-tools/latest.html)**
@@ -66,19 +66,19 @@
 - [颜丹晨值得吗：从哪部作品开始看](https://r38g08.cn/POST/3699_7018099.shtml)
 - [欧美A大片攻略：怎么选不踩雷](https://tgax.cn/p-20157-f1-E6ACA7E7BE8EAE5A4A7E78987.html)
 - [白袜子挠脚心推荐入门](https://ydkjere.cn/p-15639-f0-E799BDE8A29CE5AD90E68CA0E8849AE5BF83.html)
-- [足控网是什么：新手常问问题讲透【2026最新实用指南】](https://ztuxama.cn/p-65148-f3-E8B6B3E68EA7E7BD91.html)
-- [音频降噪处理软件在线使用的底层逻辑与工具选型](https://duzvoiz.cn/p-160959-E99FB3E9A291E9998DE599AAE5A484E79086E8BDAFE4BBB6E59CA8E7BABFE4BDBFE794A8.html)
-- [微信拍一拍后缀怎么设置内容：老用户实测全流程与常见坑点](https://duzvoiz.cn/p-183394-E5BEAEE4BFA1E68B8DE4B880E68B8DE5908EE7BC80E6808EE4B988E8AEBEE7BDAEE58685E5AEB9.html)
-- [哪个AI可以生成Excel表格：目前主流工具的实测对比分析](https://duzvoiz.cn/p-163355-E593AAE4B8AAaiE58FAFE4BBA5E7949FE68890excelE8A1A8E6A0BC.html)
-- [删除Word文档中大量空行的三种实用方法](http://tool.edatyu.cn/p-172235-E588A0E999A4wordE69687E6A1A3E4B8ADE5AD98E59CA8E79A84E5A4A7E9878FE7A9BAE8A18C.html)
-- [显卡和CPU哪个更影响游戏性能：实测数据与选购避坑指南](http://tool.edatyu.cn/p-170700-E698BEE58DA1E5928CCPUE593AAE4B8AAE69BB4E5BDB1E5938DE6B8B8E6888FE680A7E883BD.html)
-- [免费思维导图软件 Xmind 实测：功能深度、限制与真实替代方案](https://ztuxama.cn/p-146199-E5858DE8B4B9E6809DE7BBB4E5AFBCE59BBEE8BDAFE4BBB6xmind.html)
-- [pdf阅读器绿色版免安装：精选工具与避坑指南](https://ztuxama.cn/p-172113-pdfE99885E8AFBBE599A8E7BBBFE889B2E78988E5858DE5AE89E8A385.html)
-- [Excel常用函数公式大全表格：避坑指南与核心功能速查](https://ztuxama.cn/p-145546-excelE5B8B8E794A8E587BDE695B0E585ACE5BC8FE5A4A7E585A8E8A1A8E6A0BC.html)
-- [代替WPS办公软件有哪些好用？这几款实测不踩坑](https://ztuxama.cn/p-143881-E4BBA3E69BBFwpsE58A9EE585ACE8BDAFE4BBB6E69C89E593AAE4BA9BE5A5BDE794A8.html)
-- [360安全浏览器屏蔽广告插件真实生效指南：设置、对比与常见误区](https://ztuxama.cn/p-143921-360E5AE89E585A8E6B58FE8A788E599A8E5B18FE894BDE5B9BFE5918AE68F92E4BBB6.html)
-- [鸿蒙系统性能优化关闭广告怎么关：实测去除弹窗的完整步骤与原理](https://ccawa.cn/p-174352-E9B8BFE89299E7B3BBE7BB9FE680A7E883BDE4BC98E58C96E585B3E997ADE5B9BFE5918AE6808EE4B988E585B3.html)
-- [汉字的历史和演变过程PPT免费下载，哪个平台资源真正好用](https://ccawa.cn/p-162104-E6B189E5AD97E79A84E58E86E58FB2E5928CE6BC94E58F98E8BF87E7A88BpptE5858DE8B4B9.html)
-- [AI提示词生成器工具大盘点：真实功能、选型避坑与使用技巧](https://ccawa.cn/p-162999-aiE68F90E7A4BAE8AF8DE7949FE68890E599A8.html)
-- [Silk浏览器：亚马逊自研移动端浏览器的技术细节与生态定位](http://tool.xiaoguanggao.cn/p-183247-SilkE6B58FE8A788E599A8.html)
+- [百分比增长率与同比环比在线计算器（手机电脑通用） - hjecwsc](https://hjecwsc.cn/tool-baifenbi-zengzhang.html)
+- [手机屏幕怎么投屏到电脑上：三大主流协议与跨平台实测对比](https://r38g08.cn/p-182079-E6898BE69CBAE5B18FE5B995E6808EE4B988E68A95E5B18FE588B0E794B5E88491E4B88A.html)
+- [二手房过户费用计算器在线计算，到底靠不靠谱？](https://r38g08.cn/p-143937-E4BA8CE6898BE688BFE8BF87E688B7E8B4B9E794A8E8AEA1E7AE97E599A8E59CA8E7BABFE8AEA1E7AE97.html)
+- [免费配音软件文字转语音实测：哪款好用且不水印？](https://r38g08.cn/p-146203-E5858DE8B4B9E9858DE99FB3E8BDAFE4BBB6E69687E5AD97E8BDACE8AFADE99FB3.html)
+- [电脑免费听歌软件全免费不用会员？这几款真正零门槛能用](https://r38g08.cn/p-145534-E794B5E88491E5858DE8B4B9E590ACE6AD8CE8BDAFE4BBB6E585A8E5858DE8B4B9E4B88DE794A8E4BC9AE59198.html)
+- [黑神话悟空正式版显卡帧率测试：RTX 4070 Ti超频与普通版本实测对比](https://r38g08.cn/p-143897-E9BB91E7A59EE8AF9DE6829FE7A9BAE6ADA3E5BC8FE78988E698BEE58DA1E5B8A7E78E87E6B58BE8AF95.html)
+- [电脑截图怎么下拉截长图快捷键：Windows与Mac原生工具完整对照](https://r38g08.cn/p-143857-E794B5E88491E688AAE59BBEE6808EE4B988E4B88BE68B89E688AAE995BFE59BBEE5BFABE68DB7E994AE.html)
+- [Excel单元格拆分一分为二的三种实用方法与判断标准](https://btkwnos.cn/p-159700-excelE6808EE4B988E68B86E58886E58D95E58583E6A0BCE4B880E58886E4B8BAE4BA8C.html)
+- [小红书删除笔记会限流吗？真实数据与避坑实操经验](https://ttportm.cn/p-184140-E5B08FE7BAA2E4B9A6E588A0E999A4E7AC94E8AEB0E4BC9AE99990E6B581E59097.html)
+- [电脑原神帧数提升实操指南：误区、设置与硬件实测方案](https://ccawa.cn/p-184218-E794B5E88491E58E9FE7A59EE68F90E9AB98E5B8A7E695B0.html)
+- [电脑上微信多开怎么设置？三种方法实测对比](https://nkgahtg.cn/p-183951-E794B5E88491E4B88AE5BEAEE4BFA1E5A49AE5BC80E6808EE4B988E8AEBEE7BDAE.html)
+- [绝区零最低电脑配置是多少？低端PC玩家的生存指南](https://ttportm.cn/p-172642-E7BB9DE58CBAE99BB6E69C80E4BD8EE794B5E88491E9858DE7BDAEE698AFE5A49AE5B091.html)
+- [手机录屏无水印怎么设置：安卓iOS系统原生功能与第三方工具深度对比](https://ttportm.cn/p-177917-E6898BE69CBAE5BD95E5B18FE697A0E6B0B4E58DB0E6808EE4B988E8AEBEE7BDAE.html)
+- [微信公众号排版软件深度测评：轻量级与专业级工具的差异化功能与选型指南](https://ttportm.cn/p-175281-E5BEAEE4BFA1E585ACE4BC97E58FB7E68E92E78988E8BDAFE4BBB6.html)
+- [安卓手机电脑互传文件软件：老用户避坑指南与三大类工具深度对比](https://nkgahtg.cn/p-169088-E5AE89E58D93E6898BE69CBAE794B5E88491E4BA92E4BCA0E69687E4BBB6E8BDAFE4BBB6.html)
 
